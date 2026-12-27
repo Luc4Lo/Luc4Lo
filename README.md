@@ -4,6 +4,12 @@ I build software, machine learning models, and embedded systems. These are proje
 
 [Connect on LinkedIn](https://www.linkedin.com/in/luca-lorusso-b6a5711a8/) · [Browse my repositories](https://github.com/Luc4Lo?tab=repositories)
 
+## Independent projects
+
+- [Geed](https://geed.app/)
+- [Highclub](https://highclub.app/)
+- [Highclub on the App Store](https://apps.apple.com/us/app/highclub-fashion-sharing/id6759844042)
+
 ## Selected projects
 
 | Project | Area | What we built |
